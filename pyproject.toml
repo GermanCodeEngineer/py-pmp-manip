@@ -39,7 +39,7 @@ dev = [
     "graphviz~=0.21",
     "pytest~=9.2",
     "tomlkit~=0.15",
-    "coverage~=7.17",
+    "coverage~=7.18",
     "pipreqs~=0.5",
 ]
 
